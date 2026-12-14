@@ -11,8 +11,8 @@ import sys
 
 ENTRY = (
     "Sorry I'm late: I helped a grandma cross the street, she made me "
-    "cross back to prove she didn't need help, and by lap three there "
-    "was a small parade."
+    "cross back to prove she didn't need help, and by lap three we'd "
+    "picked up a small parade."
 )
 
 MAX_CHARS = 160

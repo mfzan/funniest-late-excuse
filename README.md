@@ -6,7 +6,7 @@
 
 One sentence, no alarm clocks, no traffic: the twist is a heroic detour that escalates — a good deed the recipient refuses to let end — until the helper is no longer helping, just along for the ride. Deadpan throughout, with the reversal saved for the final beat.
 
-> Sorry I'm late: I helped a grandma cross the street, she made me cross back to prove she didn't need help, and by lap three there was a small parade.
+> Sorry I'm late: I helped a grandma cross the street, she made me cross back to prove she didn't need help, and by lap three we'd picked up a small parade.
 
 ## Run it
 
